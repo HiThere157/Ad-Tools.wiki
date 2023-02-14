@@ -20,7 +20,7 @@ Example:
 
 ![image](https://user-images.githubusercontent.com/50298235/218868987-0a006b7f-ab96-4773-8c19-c1a5396cd252.png)
 
-# Active Directory Module
+# RSAT Tools
 The Active Directory Module is included in the Remote Server Administration Tools (RSAT). Administrator Privileges are required.
 
 ## Install

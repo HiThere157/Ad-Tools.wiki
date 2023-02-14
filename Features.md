@@ -1,0 +1,8 @@
+# Automatic Domain Import Feature
+AD-Tools features an automatic Domain Import Feature that saves Time and streamlines the Process of using this App. When you first launch the App, it automatically detects the Domains that are available on your local Network and imports the necessary Information into the App's Configuration.
+
+This means that you can begin using the App right away to search and query Objects within those Domains without having to manually add the Domain Information yourself.
+
+Once the initial Import is complete, you can then manually configure the App's settings to add or remove Domains as needed. This gives you the flexibility to manage and monitor Domains that are not detected automatically.
+
+Overall, the automatic Domain Import feature is a convenient Way to get started with the App quickly and easily.

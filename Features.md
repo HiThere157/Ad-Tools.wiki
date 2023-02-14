@@ -9,3 +9,6 @@ Overall, the automatic Domain Import feature is a convenient Way to get started 
 
 # Remote Computer Actions
 AD-Tools makes it easy to manage your Domain joined Computers by providing quick Access to Computer Management, Remote PowerShell, and Remote Desktop Sessions.
+
+![image](https://user-images.githubusercontent.com/50298235/218867191-8f858dbf-e488-4698-8f61-273f77118b70.png)
+

@@ -6,3 +6,6 @@ This means that you can begin using the App right away to search and query Objec
 Once the initial Import is complete, you can then manually configure the App's settings to add or remove Domains as needed. This gives you the flexibility to manage and monitor Domains that are not detected automatically.
 
 Overall, the automatic Domain Import feature is a convenient Way to get started with the App quickly and easily.
+
+# Remote Computer Actions
+AD-Tools makes it easy to manage your Domain joined Computers by providing quick Access to Computer Management, Remote PowerShell, and Remote Desktop Sessions.

@@ -26,7 +26,7 @@ The Active Directory Module is included in the Remote Server Administration Tool
 ## Install
 The easiest Installation Method is Powershell
 ```powershell
-Add-WindowsCapability –online –Name “Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0”
+Add-WindowsCapability –Online –Name “Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0”
 ```
 
 ## Verify Installation

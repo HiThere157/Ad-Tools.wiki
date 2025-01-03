@@ -4,14 +4,14 @@
 
 # Getting Started
 Welcome to the Ad Tools wiki! This wiki will help you get started with Ad Tools and help you with any issues you may have.
-
-<br>
+For more information on how to use Ad-Tools and more detailed information on the features, visit the [Usage](https://github.com/HiThere157/Ad-Tools/wiki/Usage) page.
 
 ## Installation
 Download the latest release from the [Releases](https://github.com/HiThere157/Ad-Tools/releases) page.
 The `ActiveDirectory` and `AzureAD` Powershell Modules are required. For more information, visit the [Installation Instructions](https://github.com/HiThere157/Ad-Tools/wiki/Installation).
 
-## Usage
+
+## Advanced Usage
 To start Ad-Tools with other users than the current user, it is required that Ad-Tools was installed for all users on the machine. If Ad-Tools was installed for the current user only, it is not possible to start Ad-Tools with other users.
 
 To Launch Ad-Tools as a different user, use `Shift + Right Click` on the Ad-Tools executable and select `Run as different user`.
